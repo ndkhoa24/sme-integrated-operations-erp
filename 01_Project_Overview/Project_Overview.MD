@@ -143,7 +143,8 @@ The project will produce the following artifacts:
 
 ### Constraints
 
-- The project has a 12-week development and analysis schedule.
+- The project has a 12-week business analysis and solution design schedule.
+- The project focuses on business analysis, requirements documentation, and clickable prototype development rather than full ERP implementation.
 - The scope is limited to essential wholesale distribution operations.
 - The project is developed as a portfolio initiative without a real client.
 - Business requirements and process models will be documented in English.
